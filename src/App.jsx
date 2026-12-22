@@ -779,7 +779,7 @@ export default function IntegroSystems() {
               </span>
             </h1>
             <p className="text-lg md:text-xl lg:text-2xl text-gray-100 mb-10 max-w-3xl mx-auto leading-relaxed animate-fadeInUp drop-shadow-md px-4" style={{animationDelay: '0.2s'}}>
-              Empowering South African businesses with resilient IT systems, intelligent automation, and multi-layered cybersecurity solutions designed for operational excellence.
+              Integro Systems delivers managed IT services, business automation, systems integration and cybersecurity solutions that help South African businesses operate smarter, securely and more efficientl
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fadeInUp" style={{animationDelay: '0.4s'}}>
               <button 
