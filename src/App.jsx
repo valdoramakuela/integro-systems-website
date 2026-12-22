@@ -773,9 +773,9 @@ export default function IntegroSystems() {
               Trusted IT Partner for South African Enterprises
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold mb-6 leading-tight animate-fadeInUp drop-shadow-lg break-words">
-              <span className="text-white font-extrabold">Enterprise-Grade IT Infrastructure,</span>
+              <span className="text-white font-extrabold">Technology That Works. Systems That Connect.</span>
               <span className="block mt-2 font-extrabold animated-gradient-text">
-                Delivered with Precision
+                Businesses That Grow
               </span>
             </h1>
             <p className="text-lg md:text-xl lg:text-2xl text-gray-100 mb-10 max-w-3xl mx-auto leading-relaxed animate-fadeInUp drop-shadow-md px-4" style={{animationDelay: '0.2s'}}>
