@@ -113,12 +113,12 @@ export default function IntegroSystems() {
     script.defer = true;
     
     script.onload = () => {
-      console.log('✅ Turnstile script loaded successfully');
+      console.log(' Turnstile script loaded successfully');
       setTurnstileLoaded(true);
     };
     
     script.onerror = () => {
-      console.error('❌ Failed to load Turnstile script');
+      console.error(' Failed to load Turnstile script');
       setSubmitStatus('error');
       setErrorMessage('Security verification failed to load. Please refresh the page.');
     };
@@ -142,7 +142,7 @@ export default function IntegroSystems() {
     if (turnstileWidgetId !== null && window.turnstile) {
       try {
         window.turnstile.remove(turnstileWidgetId);
-        console.log('🗑️ Removed old Turnstile widget');
+        console.log(' Removed old Turnstile widget');
       } catch (e) {
         console.log('No widget to remove');
       }
@@ -160,21 +160,21 @@ export default function IntegroSystems() {
         sitekey: '0x4AAAAAACMrxA4X4MrL5wYR',
         theme: 'dark',
         callback: function(token) {
-          console.log('✅ Turnstile verified successfully');
+          console.log(' Turnstile verified successfully');
         },
         'error-callback': function() {
-          console.error('❌ Turnstile verification error');
+          console.error(' Turnstile verification error');
           setSubmitStatus('error');
           setErrorMessage('CAPTCHA verification failed. Please refresh the page and try again.');
         },
         'expired-callback': function() {
-          console.log('⏰ Turnstile token expired, resetting...');
+          console.log(' Turnstile token expired, resetting...');
           if (window.turnstile && widgetId !== null) {
             window.turnstile.reset(widgetId);
           }
         },
         'timeout-callback': function() {
-          console.log('⏱️ Turnstile timeout, resetting...');
+          console.log(' Turnstile timeout, resetting...');
           if (window.turnstile && widgetId !== null) {
             window.turnstile.reset(widgetId);
           }
@@ -182,9 +182,9 @@ export default function IntegroSystems() {
       });
       
       setTurnstileWidgetId(widgetId);
-      console.log('✅ Turnstile widget rendered with ID:', widgetId);
+      console.log(' Turnstile widget rendered with ID:', widgetId);
     } catch (error) {
-      console.error('❌ Error rendering Turnstile widget:', error);
+      console.error(' Error rendering Turnstile widget:', error);
       setSubmitStatus('error');
       setErrorMessage('Failed to initialize security verification. Please refresh the page.');
     }
@@ -295,7 +295,7 @@ export default function IntegroSystems() {
         if (turnstileWidgetId !== null && window.turnstile) {
           try {
             window.turnstile.reset(turnstileWidgetId);
-            console.log('✅ Turnstile widget reset after successful submission');
+            console.log(' Turnstile widget reset after successful submission');
           } catch (e) {
             console.error('Failed to reset Turnstile:', e);
           }
@@ -531,7 +531,7 @@ export default function IntegroSystems() {
     }
   ];
 
-  // ⭐ NEW PROJECT SERVICES ARRAY ⭐
+  //  NEW PROJECT SERVICES ARRAY 
   const projectServices = [
     {
       icon: Cloud,
@@ -706,7 +706,7 @@ export default function IntegroSystems() {
                 Packages
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-teal-500 group-hover:w-full transition-all duration-300"></span>
               </a>
-              {/* ⭐ NEW PROJECTS LINK ⭐ */}
+              {/*  NEW PROJECTS LINK  */}
               <a href="#projects" className="text-gray-700 hover:text-blue-600 transition-colors duration-300 font-medium relative group">
                 Projects
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-teal-500 group-hover:w-full transition-all duration-300"></span>
@@ -740,7 +740,7 @@ export default function IntegroSystems() {
             <div className="px-4 py-4 space-y-3">
               <a href="#services" onClick={() => setMobileMenuOpen(false)} className="block text-gray-700 hover:text-blue-600 py-2 transition-colors">Services</a>
               <a href="#packages" onClick={() => setMobileMenuOpen(false)} className="block text-gray-700 hover:text-blue-600 py-2 transition-colors">Packages</a>
-              {/* ⭐ NEW PROJECTS LINK IN MOBILE ⭐ */}
+              {/*  NEW PROJECTS LINK IN MOBILE  */}
               <a href="#projects" onClick={() => setMobileMenuOpen(false)} className="block text-gray-700 hover:text-blue-600 py-2 transition-colors">Projects</a>
               <a href="#about" onClick={() => setMobileMenuOpen(false)} className="block text-gray-700 hover:text-blue-600 py-2 transition-colors">About</a>
               <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="block text-gray-700 hover:text-blue-600 py-2 transition-colors">Contact</a>
@@ -908,7 +908,7 @@ export default function IntegroSystems() {
         </div>
       </section>
 
-      {/* ⭐⭐⭐ PROJECT-BASED SERVICES SECTION - UPDATED DESIGN ⭐⭐⭐ */}
+      {/*  PROJECT-BASED SERVICES SECTION - UPDATED DESIGN  */}
       <section id="projects" className="py-20 px-4 bg-gradient-to-b from-slate-50 to-white">
         <div className="max-w-7xl mx-auto">
           {/* Header */}
